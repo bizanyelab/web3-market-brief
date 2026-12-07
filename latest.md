@@ -1,23 +1,23 @@
 # Web3 Market Brief — 2026-12-07
 
-*Generated 2026-12-07 01:11 UTC (09:11 CST) · Sources: Binance public data, OKX public API, alternative.me*
+*Generated 2026-12-07 09:44 UTC (17:44 CST) · Sources: Binance public data, OKX public API, alternative.me*
 
 ## Prices
 
 | Asset | Price | 24h | 7d | 30d | Trend (30d) |
 |---|---|---|---|---|---|
-| **BTC** | $46,073.16 | +7.12% | -22.76% | -39.31% | <img src="assets/spark-BTC.svg" width="180"> |
-| **ETH** | $1,425.85 | +6.90% | -14.30% | -36.29% | <img src="assets/spark-ETH.svg" width="180"> |
-| **SOL** | $60.69 | +5.42% | -16.37% | -32.42% | <img src="assets/spark-SOL.svg" width="180"> |
-| **SUI** | $0.5832 | +3.68% | -12.99% | -31.93% | <img src="assets/spark-SUI.svg" width="180"> |
+| **BTC** | $48,147.06 | +8.83% | -19.24% | -36.54% | <img src="assets/spark-BTC.svg" width="180"> |
+| **ETH** | $1,505.07 | +7.46% | -9.63% | -32.82% | <img src="assets/spark-ETH.svg" width="180"> |
+| **SOL** | $62.75 | +6.05% | -13.52% | -30.12% | <img src="assets/spark-SOL.svg" width="180"> |
+| **SUI** | $0.5993 | +5.03% | -10.61% | -30.06% | <img src="assets/spark-SUI.svg" width="180"> |
 
 ## Perpetual funding (per 8h, OKX)
 
 | Market | Funding | Annualized (approx.) |
 |---|---|---|
-| BTC-USDT perp | -0.0012% | -1.3% |
-| ETH-USDT perp | -0.0005% | -0.5% |
-| SOL-USDT perp | -0.0041% | -4.5% |
+| BTC-USDT perp | -0.0100% | -11.0% |
+| ETH-USDT perp | -0.0011% | -1.2% |
+| SOL-USDT perp | -0.0033% | -3.6% |
 
 ## Sentiment
 
